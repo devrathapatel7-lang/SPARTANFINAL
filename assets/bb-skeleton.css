@@ -204,6 +204,8 @@ p { margin-bottom: var(--len-1em); }
 .svc-card .ic { margin: var(--len-22px) var(--len-22px) var(--space-2); width: 30px; height: 30px; color: var(--sky); }
 .svc-card h3 { color: var(--white); margin: 0 var(--len-22px) var(--len-6px); }
 .svc-card p { color: var(--c-x7); margin: 0 var(--len-22px) var(--len-10px); font-size: .95rem; }
+.svc-card p a { color: var(--white); text-decoration: underline; text-underline-offset: 2px; }
+.svc-card p a:hover, .svc-card p a:focus-visible { color: var(--sky); }
 .link-more { display: inline-block; margin: 0 var(--len-22px); color: var(--sky); font-weight: 700; }
 .post-card .link-more { color: var(--accent-text); }
 .bb-white-cards .offer-card, .bb-white-cards .team-card { background: var(--white); color: var(--ink); border-radius: var(--radius); padding: var(--space-5); }
