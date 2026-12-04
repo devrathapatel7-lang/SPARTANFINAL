@@ -515,7 +515,7 @@ h1, h2, h3 { text-wrap: balance; }
 .hero-facts > summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; align-items: center; gap: 8px; min-height: 28px; }
 .hero-facts > summary::-webkit-details-marker { display: none; }
 .hero-facts > summary::after { content: "+"; margin-left: auto; font-size: 1.2rem; line-height: 1; }
-.hero-facts[open] > summary::after { content: "‘2"; }
+.hero-facts[open] > summary::after { content: "\2212"; }
 .hero-facts .tldr, .hero-facts .triples { margin-top: var(--len-10px); }
 .hero-facts .tldr { background: transparent; border: 0; padding: 0; }
 .hero-facts a { color: var(--white); text-decoration: underline; text-underline-offset: 2px; }
