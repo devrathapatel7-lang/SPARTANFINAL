@@ -292,6 +292,7 @@ p { margin-bottom: var(--len-1em); }
 .cta-band { background: var(--navy-2); color: var(--white); padding: var(--pad-70px) 0; text-align: center; }
 .cta-band h2 { color: var(--white); }
 .cta-band .kicker { color: var(--sky); }
+.cta-band p { margin-left: auto; margin-right: auto; }
 .cta-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin: var(--len-18px) 0 var(--space-3); }
 .bb-cta-micro { color: var(--c-x12); font-size: .9rem; margin: 0; }
 
@@ -514,9 +515,11 @@ h1, h2, h3 { text-wrap: balance; }
 .hero-facts > summary { cursor: pointer; font-weight: 700; list-style: none; display: flex; align-items: center; gap: 8px; min-height: 28px; }
 .hero-facts > summary::-webkit-details-marker { display: none; }
 .hero-facts > summary::after { content: "+"; margin-left: auto; font-size: 1.2rem; line-height: 1; }
-.hero-facts[open] > summary::after { content: "Â‘2"; }
+.hero-facts[open] > summary::after { content: "‘2"; }
 .hero-facts .tldr, .hero-facts .triples { margin-top: var(--len-10px); }
 .hero-facts .tldr { background: transparent; border: 0; padding: 0; }
+.hero-facts a { color: var(--white); text-decoration: underline; text-underline-offset: 2px; }
+.hero-facts a:hover, .hero-facts a:focus-visible { color: var(--sky); }
 /* Contact on phones: the form card sat inside a padded card, leaving a 235px form whose button wrapped to two lines.
    The outer card drops its padding there so the form matches every other page's width. */
 @media (max-width: 600px) { .bb-card-plain:has(> .form-card) { padding: 0; background: transparent; box-shadow: none; } }
@@ -1093,6 +1096,7 @@ main p.sec-cta span { font-weight: 600; }
 /* row 314: prose measure about 60-75 characters; centred bands keep the block centred */
 main p { max-width: 72ch; }
 main .bb-center-head p, main .bb-center-head .section-lead, main .reviews p, main .xp-block > p { margin-left: auto; margin-right: auto; }
+main .bb-center-head .svc-card p { margin-left: var(--len-22px); margin-right: var(--len-22px); }
 main .bb-center-head .bb-card p, main .bb-center-head .xp-card p, main .bb-center-head details p { margin-left: 0; margin-right: 0; }
 
 /* row 346: prose over 200 characters reads left-aligned, never centred */
