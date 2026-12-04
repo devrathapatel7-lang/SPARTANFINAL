@@ -573,6 +573,7 @@ h3 { font-weight: 500; }
 .reviews .wrap.bb-center-head > .kicker, .bb-center-head > .wrap > .kicker { display: flex; align-items: center; justify-content: center; gap: 14px; }
 .reviews .wrap.bb-center-head > .kicker::before, .reviews .wrap.bb-center-head > .kicker::after, .bb-center-head > .wrap > .kicker::before, .bb-center-head > .wrap > .kicker::after { content: ""; width: 44px; height: 1px; background: currentColor; opacity: .55; }
 .hero .kicker { background: transparent; padding: 0; color: var(--c-x15); }
+.hero.bb-hero-plain .kicker { color: var(--accent-text); }
 .hero .kicker a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 
 /* Stats strip (old site's black band of big red serif figures), used for the home trust band */
