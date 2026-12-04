@@ -1,0 +1,5 @@
+# STAGING COPY ONLY (Bloomview QA review). Never merge this branch.
+Header always set X-Robots-Tag "noindex, nofollow, noarchive"
+RedirectMatch 404 /\.git
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
