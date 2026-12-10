@@ -81,6 +81,41 @@
       "source": "/union-county/gutter-repair/",
       "destination": "/gutter-installation/",
       "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(roof-repair-services|emergency-roof-repair)/",
+      "destination": "/roof-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(roof-replacement-services|new-roof-installation)/",
+      "destination": "/roof-replacement/",
+      "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(residential-roofing-contractors|commercial-roofing-contractors)/",
+      "destination": "/services/",
+      "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(gutter-installation-services|gutter-repair|gutter-repair-and-cleaning)/",
+      "destination": "/gutter-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(chimney-repair-services|chimney-flashing-repair)/",
+      "destination": "/chimney-repair/",
+      "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(siding-installation-services)/",
+      "destination": "/siding-installation/",
+      "permanent": true
+    },
+    {
+      "source": "/:location(bergen-county|burlington-county|camden-county|edison-nj|elizabeth-nj|essex-county|gloucester-county|hunterdon-county|jersey-city-nj|mercer-county|middlesex-county|monmouth-county|morris-county|newark-nj|ocean-county|passaic-county|paterson-nj|princeton-nj|somerset-county|sussex-county|union-county|warren-county)/:svc(storm-damage-roof-repair)/",
+      "destination": "/storm-damage-roof-repair/",
+      "permanent": true
     }
   ],
   "headers": [
