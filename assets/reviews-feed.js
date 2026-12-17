@@ -5,7 +5,10 @@
 (function () {
   var box = document.querySelector('.rev-live[data-feed]');
   if (!box || !window.fetch) return;
-  var grid = box.querySelector('.rev-grid');
+  /* 2026-12-17: newest reviews join the selected cards in ONE grid (sheet: one review grid); the box keeps the
+     live note, and the static cards stay as the fallback when the feed is down. */
+  var sec = box.closest('section') || document;
+  var grid = [].filter.call(sec.querySelectorAll('.rev-grid'), function (g) { return !box.contains(g); })[0] || box.querySelector('.rev-grid');
   var note = box.querySelector('.rev-live-note');
   var tpl = document.querySelector('.review-card .stars .star');
   var shown = {};

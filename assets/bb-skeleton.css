@@ -1216,3 +1216,9 @@ main .xp-block .card-grid + p { margin-top: var(--space-5); }
 /* sheet 2026-11-23: source lines read as footnotes; before/after pairs stack on small phones */
 .bb-post-body .post-sources, .post-sources { font-size: .875rem; line-height: 1.5; }
 @media (max-width: 480px) { .job-pair { grid-template-columns: 1fr; } }
+/* 2026-12-17 layout batch (sheet: layout clean, every class styled): in-page jumps to a band clear the sticky header;
+   the decorative hero watermark's text box stays inside the hero instead of running past the viewport (same look). */
+.bb-band { scroll-margin-top: 96px; }
+.hero-key > span { display: block; overflow: hidden; }
+/* the live feed now fills the selected-review grid, so its own empty grid takes no space under the note head */
+.rev-live .rev-grid:empty { display: none; }
