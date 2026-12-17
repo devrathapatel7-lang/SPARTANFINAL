@@ -1222,3 +1222,7 @@ main .xp-block .card-grid + p { margin-top: var(--space-5); }
 .hero-key > span { display: block; overflow: hidden; }
 /* the live feed now fills the selected-review grid, so its own empty grid takes no space under the note head */
 .rev-live .rev-grid:empty { display: none; }
+/* 2026-12-17 conversion batch: the fixed quote tab (tx-qtab = the Bloomview template name for it) shows a focus ring
+   for keyboard users; section-end inspection lines were added to long sections (p.sec-cta, row 317 pattern). */
+a.tx-qtab:focus-visible { outline: 2px solid var(--white); outline-offset: -4px; }
+.bb-post-body p.sec-cta { margin-bottom: var(--space-6); }
