@@ -97,6 +97,9 @@ p { margin-bottom: var(--len-1em); }
 .tldr { background: var(--c-x6); border-left: 4px solid var(--orange); padding: var(--pad-14px) var(--pad-18px); border-radius: 0 var(--radius-12px) var(--radius-12px) 0; margin: var(--len-14px) 0; }
 .tldr ul { margin: var(--space-2) 0 0 var(--len-18px); }
 .triples p { margin-bottom: var(--len-_35em); color: var(--c-x7); font-size: .95rem; }
+/* Fact sentences as a short bullet list (2026-12-18): same sentences, same size and colour, easier to scan. */
+.triples-list { margin: 0 0 0 var(--len-18px); padding: 0; list-style: disc; }
+.triples-list li { margin-bottom: var(--len-_35em); color: var(--c-x7); font-size: .95rem; }
 .hero-ctas { display: flex; gap: 12px; flex-wrap: wrap; margin: var(--len-20px) 0; }
 .hero-chips { list-style: none; display: flex; flex-direction: column; gap: 10px; }
 .hero-chips li { display: inline-flex; align-items: center; gap: 8px; background: var(--c-x8); border: 1px solid var(--c-x9); border-radius: var(--radius-pill); padding: var(--pad-7px) var(--pad-14px); font-size: .9rem; width: max-content; max-width: 100%; }
