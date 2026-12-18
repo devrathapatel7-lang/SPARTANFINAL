@@ -1241,3 +1241,11 @@ a.tx-qtab:focus-visible { outline: 2px solid var(--white); outline-offset: -4px;
   .bb-hero .hero-copy > .kicker { margin-bottom: 6px; }
   .bb-hero .hero-chips li { padding: 5px 9px; font-size: .78rem; line-height: 1.25; }
 }
+
+/* 2026-12-19 /website-sprint batch 4 (Niño go): source lists read as footnotes, smaller and grey; blog tables fit a
+   phone screen instead of running off the side. */
+main .bb-post-body p.post-sources { font-size: max(12px, .8em); line-height: 1.5; color: #5b6470; }
+@media (max-width: 600px) {
+  .bb-post-body .table-wrap table { table-layout: fixed; font-size: .74rem; }
+  .bb-post-body .table-wrap td, .bb-post-body .table-wrap th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; }
+}
