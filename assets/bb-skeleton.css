@@ -554,7 +554,7 @@ h1, h2, h3 { text-wrap: balance; }
    big red serif figures in a stats strip, captions laid over photos, hero fade-up on load, slow hero drift,
    sections fading in on scroll. Brand red stays the client's own. Motion = opacity + transform only. */
 
-html:root { --cream: #f5f1ea; --cream-2: #faf7f2; --ink-black: #0b0b0b; --tint: #f5f1ea; --navy: #141414; --navy-2: #1d1d1d; }
+html:root { --cream: #f5f1ea; --cream-2: #faf7f2; --ink-black: #0b0b0b; --ink-black-2: #1c1c1c; --muted-2: #5b6470; --tint: #f5f1ea; --navy: #141414; --navy-2: #1d1d1d; }
 body { background: var(--cream-2); }
 .bb-white { background: var(--cream-2); }
 .bb-pale { background: var(--cream); }
@@ -836,16 +836,16 @@ dialog.est-pop{position:fixed;inset:0;margin: auto;height:fit-content}
   padding-top: var(--space-section-step);
 }
 .bb-white + .bb-white {
-  background-image: linear-gradient(180deg, var(--cream, #f5f1ea) 0, var(--cream-2, #faf7f2) 220px);
+  background-image: linear-gradient(180deg, var(--cream) 0, var(--cream-2) 220px);
 }
 .bb-pale + .bb-pale {
-  background-image: linear-gradient(180deg, var(--cream-2, #faf7f2) 0, var(--cream, #f5f1ea) 220px);
+  background-image: linear-gradient(180deg, var(--cream-2) 0, var(--cream) 220px);
 }
 /* dark pairs: light hairline, bigger top step, lifted top */
 .bb-dark + .bb-dark {
   border-top: 1px solid var(--hairline-dark);
   padding-top: var(--space-section-step);
-  background-image: linear-gradient(180deg, #1c1c1c 0, var(--ink-black, #0b0b0b) 260px);
+  background-image: linear-gradient(180deg, var(--ink-black-2) 0, var(--ink-black) 260px);
 }
 /* a third band in a row goes back to the plain tint so it never matches the one before it */
 .bb-white + .bb-white + .bb-white,
@@ -958,7 +958,7 @@ dialog.est-pop{position:fixed;inset:0;margin: auto;height:fit-content}
 .xp-compare th, .xp-compare td { padding: var(--pad-18px) var(--pad-22px); text-align: left; vertical-align: top; border: 0; background: none; }
 .xp-compare thead th { font-size: 1.12rem; font-weight: 700; padding-top: var(--pad-20px); padding-bottom: var(--pad-20px); }
 .xp-compare thead th:first-child, .xp-compare tbody th { width: 21%; padding-left: 0; }
-.xp-compare thead th:first-child { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: #4b5563; vertical-align: bottom; }
+.xp-compare thead th:first-child { font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; color: var(--c-4b5563); vertical-align: bottom; }
 .xp-compare tbody th { font-weight: 700; color: var(--navy); }
 .xp-compare tbody tr + tr th { border-top: 1px solid var(--line); }
 .xp-compare thead th:nth-child(2), .xp-compare tbody td:nth-of-type(1) { background: var(--white); color: var(--ink); }
@@ -1244,7 +1244,7 @@ a.tx-qtab:focus-visible { outline: 2px solid var(--white); outline-offset: -4px;
 
 /* 2026-12-19 /website-sprint batch 4 (Niño go): source lists read as footnotes, smaller and grey; blog tables fit a
    phone screen instead of running off the side. */
-main .bb-post-body p.post-sources { font-size: max(12px, .8em); line-height: 1.5; color: #5b6470; }
+main .bb-post-body p.post-sources { font-size: max(12px, .8em); line-height: 1.5; color: var(--muted-2); }
 @media (max-width: 600px) {
   .bb-post-body .table-wrap table { table-layout: fixed; font-size: .74rem; }
   .bb-post-body .table-wrap td, .bb-post-body .table-wrap th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; }
@@ -1263,7 +1263,7 @@ main .bb-post-body p.post-sources { font-size: max(12px, .8em); line-height: 1.5
 .bb-post-band .bb-post-body > [data-section]:last-child > :last-child,
 .bb-post-band .wrap-narrow > :last-child { margin-bottom: 0; }
 .bb-post-band .xp-block { margin-bottom: 0; }
-main .bb-post-body p.post-sources { border-top: 1px solid var(--line, #e2ddd3); padding-top: 14px; margin-top: 8px; }
+main .bb-post-body p.post-sources { border-top: 1px solid var(--line); padding-top: var(--pad-14px); margin-top: var(--space-2); }
 
 /* 2026-12-19 /website-sprint batch 5 (Niño go): a section-end inspection line written as a div (so it breaks a run of
    paragraphs) looks the same as the p version; About team block gives the copy the wider column and puts it above the
@@ -1274,3 +1274,17 @@ main div.sec-cta span { font-weight: 600; }
 .bb-dark div.sec-cta span, .bb-dark div.sec-cta span a { color: var(--white); }
 .team-row { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); }
 @media (max-width: 860px) { .team-row { grid-template-columns: minmax(0, 1fr); } .team-row > .team-card { order: -1; } }
+
+/* 2026-12-19 /website-sprint batch 7 (Niño go): comparison tables, featured-review tag, step list, one-line hero kicker on phones */
+.bb-compare-table { overflow-x: auto; margin: var(--space-4) 0 var(--space-5); text-align: left; }
+.bb-compare-table table { width: 100%; border-collapse: collapse; font-size: .95rem; line-height: 1.5; background: var(--white); border-radius: var(--radius); overflow: hidden; }
+.bb-compare-table caption { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.bb-compare-table th, .bb-compare-table td { padding: var(--pad-14px); text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); color: var(--ink); }
+.bb-compare-table thead th { background: var(--navy); color: var(--white); font-weight: 700; }
+.bb-compare-table tbody th { background: var(--tint); font-weight: 700; }
+.bb-compare-table tbody tr:last-child th, .bb-compare-table tbody tr:last-child td { border-bottom: 0; }
+@media (max-width: 600px) { .bb-compare-table table { font-size: .82rem; } .bb-compare-table th, .bb-compare-table td { padding: var(--pad-10px) var(--pad-7px); overflow-wrap: break-word; } .bb-compare-table tbody th, .bb-compare-table thead th:first-child { min-width: 96px; width: 96px; } }
+.form-review-tag { font-weight: 700; text-transform: uppercase; letter-spacing: .06em; font-size: .72rem; }
+.bb-post-body ol.bb-step-list { padding-left: 1.4em; margin: 0 0 var(--space-4); }
+.bb-post-body ol.bb-step-list li { margin-bottom: var(--space-2); }
+@media (max-width: 420px) { .hero .kicker, [data-section="hero"] .kicker { letter-spacing: .08em; font-size: 12px !important; margin-bottom: var(--len-5px); } main > [data-section="hero"]:first-child { padding-top: var(--space-1); } }
