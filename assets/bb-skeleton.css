@@ -1249,3 +1249,18 @@ main .bb-post-body p.post-sources { font-size: max(12px, .8em); line-height: 1.5
   .bb-post-body .table-wrap table { table-layout: fixed; font-size: .74rem; }
   .bb-post-body .table-wrap td, .bb-post-body .table-wrap th { padding: 6px 5px; overflow-wrap: anywhere; hyphens: auto; }
 }
+
+/* 2026-12-19 /website-sprint batch 4 part 2 (Niño go): long articles, cost, FAQ and certification pages and the
+   Bridgewater questions now run one heading per band, alternating the two creams; these bands are tighter than a full
+   section so a long read doesn't turn into big gaps. Source lists get a hairline on top, like a footnote. */
+.section.bb-post-band { padding: 52px 0; }
+.bb-white + .bb-white.bb-post-band, .bb-pale + .bb-pale.bb-post-band { padding-top: 52px; }
+@media (max-width: 860px) { .section.bb-post-band { padding: 34px 0; } }
+.bb-post-band .bb-post-body > h2:first-child,
+.bb-post-band .bb-post-body > [data-section] > h2:first-child,
+.bb-post-band .wrap-narrow > h2:first-child { margin-top: 0; }
+.bb-post-band .bb-post-body > :last-child,
+.bb-post-band .bb-post-body > [data-section]:last-child > :last-child,
+.bb-post-band .wrap-narrow > :last-child { margin-bottom: 0; }
+.bb-post-band .xp-block { margin-bottom: 0; }
+main .bb-post-body p.post-sources { border-top: 1px solid var(--line, #e2ddd3); padding-top: 14px; margin-top: 8px; }
