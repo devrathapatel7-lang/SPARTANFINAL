@@ -12,7 +12,24 @@
   var note = box.querySelector('.rev-live-note');
   var tpl = document.querySelector('.review-card .stars .star');
   var shown = {};
-  document.querySelectorAll('.review-card figcaption').forEach(function (f) {
+  /* 2026-12-19 (/website-sprint batch 2, Niño): the cards baked into the page (data-review-source="google-snapshot")
+     are the same feed as of the last deploy, so the copy reads without JavaScript; they are swapped for the live list
+     below. On a town page (data-town) a review that names another town is skipped. A job line is shown only when the
+     review itself names the job. */
+  var town = box.getAttribute('data-town') || '';
+  var TOWNS = ['Somerset', 'Bridgewater', 'Franklin', 'Hillsborough', 'Flemington', 'Manville', 'Bound Brook', 'Basking Ridge',
+    'Somerville', 'Branchburg', 'Green Brook', 'Morristown', 'Skillman', 'North Brunswick', 'Piscataway', 'South Plainfield',
+    'Chester', 'Mendham', 'Warren', 'Martinsville', 'Watchung', 'Bedminster', 'Raritan', 'Edison', 'New Brunswick', 'Princeton'];
+  var JOBS = [['roof replacement', /roof replacement|replace(d|ment)? (the |our |my )?roof|new roof/i], ['gutters', /gutter/i],
+    ['skylight', /skylight/i], ['chimney', /chimney/i], ['siding', /siding/i], ['soffits and ventilation', /soffit|ventilation/i],
+    ['flat roof', /flat roof/i], ['roof repair', /repair|leak/i], ['roof assessment', /assessment|inspect/i]];
+  function jobOf(t) { for (var i = 0; i < JOBS.length; i++) if (JOBS[i][1].test(t)) return JOBS[i][0]; return ''; }
+  function otherTown(t) {
+    if (!town) return false;
+    for (var i = 0; i < TOWNS.length; i++) if (TOWNS[i] !== town && new RegExp('\\b' + TOWNS[i] + '\\b', 'i').test(t)) return true;
+    return false;
+  }
+  document.querySelectorAll('.review-card:not([data-review-source="google-snapshot"]) figcaption').forEach(function (f) {
     shown[(f.firstChild && f.firstChild.textContent || '').trim()] = 1;
   });
   function el(tag, cls, txt) { var e = document.createElement(tag); if (cls) e.className = cls; if (txt) e.textContent = txt; return e; }
@@ -23,8 +40,9 @@
   }
   fetch(box.getAttribute('data-feed'), { credentials: 'omit' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
     if (!j || !j.reviews || !j.reviews.length) return;
-    var list = j.reviews.filter(function (x) { return x.text && !shown[x.name]; }).slice(0, 3);
+    var list = j.reviews.filter(function (x) { return x.text && !shown[x.name] && !otherTown(x.text); }).slice(0, 3);
     if (!list.length) return;
+    [].forEach.call(document.querySelectorAll('[data-review-source="google-snapshot"]'), function (n) { n.remove(); });
     list.forEach(function (x, i) {
       var fig = el('figure', 'review-card');
       fig.setAttribute('data-review-source', 'google-live');
@@ -38,6 +56,7 @@
       fig.appendChild(el('blockquote', '', x.text));
       var cap = el('figcaption', '', x.name);
       cap.appendChild(el('span', 'muted', ' · Google review · ' + fmt(x.date)));
+      var jb = jobOf(x.text); if (jb) cap.appendChild(el('span', 'rev-job', jb));
       fig.appendChild(cap);
       grid.appendChild(fig);
     });
