@@ -1229,3 +1229,15 @@ main .xp-block .card-grid + p { margin-top: var(--space-5); }
    for keyboard users; section-end inspection lines were added to long sections (p.sec-cta, row 317 pattern). */
 a.tx-qtab:focus-visible { outline: 2px solid var(--white); outline-offset: -4px; }
 .bb-post-body p.sec-cta { margin-bottom: var(--space-6); }
+
+/* 2026-12-19 /website-sprint batch 3 (STAGED, not live): on phones the trust chips sit right under the hero buttons,
+   above the form card, so H1 + call button + chips show in the first ~600px (sheet: Hero conversion essentials). */
+@media (max-width: 860px) {
+  .bb-hero .hero-copy > .hero-chips { order: 2; margin: 0 0 var(--space-3); }
+  .bb-hero .hero-grid > .form-card, .bb-hero .hero-grid > #estimate { order: 3; }
+  .bb-hero .hero-copy > .hero-ctas { margin-bottom: var(--space-2); }
+  .bb-hero .hero-chips { gap: 6px; }
+  section.bb-hero { padding-top: 16px; }
+  .bb-hero .hero-copy > .kicker { margin-bottom: 6px; }
+  .bb-hero .hero-chips li { padding: 5px 9px; font-size: .78rem; line-height: 1.25; }
+}
