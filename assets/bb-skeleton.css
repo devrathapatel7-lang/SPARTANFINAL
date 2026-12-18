@@ -707,7 +707,7 @@ a.stat:hover span { color: var(--c-fff); }
 
 /* Row 505 (2026-11-11): the footer GBP card was 169x220 and Google drew no name/rating card at that size. Wider last column + taller map. */
 @media (min-width: 1100px) { .footer-grid { grid-template-columns: minmax(0,1.1fr) minmax(0,1fr) minmax(0,1.25fr) minmax(0,.8fr) minmax(300px,1.5fr); } .footer-grid a { overflow-wrap: anywhere; } }
-.site-footer .map-embed iframe { height: 260px; width: 100%; }
+.site-footer .map-embed iframe { height: 420px; width: 100%; }
 
 /* before/after heading is a sub-heading inside the services band (row 276: one H2 per band), styled as before */
 .ba-feature .ba-h { font-family: "Fraunces", Georgia, serif; font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.6rem); line-height: 1.1; margin: var(--len-_2em) 0 var(--len-_5em); }
