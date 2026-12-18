@@ -1264,3 +1264,13 @@ main .bb-post-body p.post-sources { font-size: max(12px, .8em); line-height: 1.5
 .bb-post-band .wrap-narrow > :last-child { margin-bottom: 0; }
 .bb-post-band .xp-block { margin-bottom: 0; }
 main .bb-post-body p.post-sources { border-top: 1px solid var(--line, #e2ddd3); padding-top: 14px; margin-top: 8px; }
+
+/* 2026-12-19 /website-sprint batch 5 (Niño go): a section-end inspection line written as a div (so it breaks a run of
+   paragraphs) looks the same as the p version; About team block gives the copy the wider column and puts it above the
+   photo on phones. */
+main div.sec-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: var(--space-3) var(--space-5);
+  margin: var(--space-6) auto var(--space-6); max-width: none; text-align: center; }
+main div.sec-cta span { font-weight: 600; }
+.bb-dark div.sec-cta span, .bb-dark div.sec-cta span a { color: var(--white); }
+.team-row { grid-template-columns: minmax(0, 0.82fr) minmax(0, 1.18fr); }
+@media (max-width: 860px) { .team-row { grid-template-columns: minmax(0, 1fr); } .team-row > .team-card { order: -1; } }
