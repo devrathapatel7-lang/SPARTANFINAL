@@ -1294,3 +1294,7 @@ main div.sec-cta span { font-weight: 600; }
 .hero-facts.facts-band a { color: var(--accent-text); }
 .hero-facts.facts-band a:hover, .hero-facts.facts-band a:focus-visible { color: var(--orange-2); }
 .hero-facts.facts-band .triples-list li, .hero-facts.facts-band .triples p { color: var(--ink); }
+
+/* 2026-12-19 Niño task 71: Roof Replacement + Roof Repair are top-level menu items; tighter link padding keeps the header on one line from 1025px */
+@media (min-width: 1025px) and (max-width: 1180px) { .nav a { padding: var(--pad-10px) var(--pad-7px); font-size: 0.9rem; } }
+@media (min-width: 1025px) and (max-width: 1099px) { .header-phone span { display: none; } }
