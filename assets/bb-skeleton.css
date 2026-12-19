@@ -1288,3 +1288,9 @@ main div.sec-cta span { font-weight: 600; }
 .bb-post-body ol.bb-step-list { padding-left: 1.4em; margin: 0 0 var(--space-4); }
 .bb-post-body ol.bb-step-list li { margin-bottom: var(--space-2); }
 @media (max-width: 420px) { .hero .kicker, [data-section="hero"] .kicker { letter-spacing: .08em; font-size: 12px !important; margin-bottom: var(--len-5px); } main > [data-section="hero"]:first-child { padding-top: var(--space-1); } }
+
+/* 2026-12-19 Niño ruling 2: town pages carry Quick facts at the top of the first band under the hero */
+.hero-facts.facts-band { margin: 0 0 var(--space-5); background: var(--tint); color: var(--ink); border: 1px solid var(--line); }
+.hero-facts.facts-band a { color: var(--accent-text); }
+.hero-facts.facts-band a:hover, .hero-facts.facts-band a:focus-visible { color: var(--orange-2); }
+.hero-facts.facts-band .triples-list li, .hero-facts.facts-band .triples p { color: var(--ink); }

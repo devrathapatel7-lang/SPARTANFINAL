@@ -60,8 +60,12 @@
       fig.appendChild(cap);
       grid.appendChild(fig);
     });
-    note.textContent = 'Live from Google · updated ' + fmt((j.updated_at || '').slice(0, 10)) +
-      ' · the newest written reviews, shown word for word.';
+    /* 2026-12-19 (Niño ruling 1): the visible note is static text baked into the page HTML, so the copy reads
+       without JavaScript; the feed date moves to the note's hover title. */
+    if (note) {
+      if (!note.textContent) note.textContent = 'Live from Google · the newest written reviews, shown word for word.';
+      note.title = 'Feed updated ' + fmt((j.updated_at || '').slice(0, 10));
+    }
     box.hidden = false;
   }).catch(function () {});
 })();
