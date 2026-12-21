@@ -1,0 +1,47 @@
+/* Wave 1 layout (Niño, 2026-12-22). Loaded after bb-skeleton.css on every page except Franklin (frozen).
+   1. One left text edge: every band-level box starts at the band's content edge. Text alignment is
+      unchanged: centred heads, kickers and short lines stay centred, now across the full column, so
+      they look the same; left-aligned text keeps its reading width and starts at the edge.
+   2. Plain (no background) text cards drop their side padding once rows stack (<=860px).
+   3. Blog source lines render as footnotes (p-long was overriding the .post-sources size). */
+
+/* 1a. narrow containers start at the content edge */
+main .wrap.wrap-narrow,
+main .bb-hero-center > .wrap { max-width: 1180px !important; }
+main .wrap > :is(.wrap-narrow, article.bb-post-body),
+main .wrap :is(.ba-feature, .xp-block, .wrap-narrow, .bb-post-body, .towns-head, .place-group, .ty-proof, .xp-compare) {
+  margin-left: 0 !important;
+}
+
+/* 1b. text boxes start at the content edge */
+main .wrap > :is(h1, h2, h3, p, .kicker, .section-lead, .dir-intro),
+main .wrap > div:not([class]) > :is(h2, h3, p),
+main .wrap-narrow > :is(h2, h3, p, .kicker),
+main .wrap :is(.ba-feature, .xp-block, .wrap-narrow, .bb-post-body, .towns-head, .place-group, .ty-proof, .xp-compare) > :is(h2, h3, p, .kicker, .section-lead),
+main .bb-center-head :is(h2, h3, p, .kicker):not(.bb-card *):not(li *):not(blockquote *):not(details *) {
+  margin-left: 0 !important;
+}
+
+/* 1c. centred text spans the whole column so it stays centred */
+main :is(.bb-center-head, .wrap-narrow, .cta-band, .bb-hero-center, .towns-head, .ty-proof, .ba-feature, .xp-compare) :is(h1, h2, h3, p, .kicker, .section-lead):not(.bb-card *):not(li *):not(blockquote *):not(details *):not(.bb-post-body *):not(.xp-policy *),
+main .section > .wrap > :is(.kicker, h2, .section-lead, p.sec-cta) {
+  max-width: none !important;
+  margin-right: 0 !important;
+}
+main :is(.bb-center-head, .wrap-narrow, .cta-band, .bb-hero-center, .towns-head, .ty-proof, .ba-feature, .xp-compare) .kicker:not(.bb-card *):not(.bb-post-body *){ width: 100%; box-sizing: border-box; }
+main .section > .wrap > .kicker { width: 100%; box-sizing: border-box; }
+main :is(.bb-center-head, .wrap-narrow, .cta-band, .bb-hero-center, .towns-head, .ty-proof, .ba-feature, .xp-compare) .kicker:not(.bb-card *):not(.bb-post-body *) { justify-content: center; }
+main :is(.bb-center-head, .wrap-narrow, .cta-band, .bb-hero-center, .towns-head, .ty-proof, .ba-feature, .xp-compare) .kicker:not(.bb-card *):not(.bb-post-body *) { display: flex; align-items: center; }
+
+/* 2. cards */
+@media (max-width: 860px) {
+  main .bb-card-plain { padding-left: 0; padding-right: 0; }
+}
+main .bb-card-dark { background-color: var(--navy); }
+
+/* 3. blog source lines as footnotes */
+main p.post-sources, main p.p-long.post-sources {
+  font-size: max(12px, .8em);
+  line-height: 1.5;
+  color: var(--muted-2);
+}
