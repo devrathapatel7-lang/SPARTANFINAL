@@ -39,7 +39,7 @@ main .bb-faq .wrap-narrow { max-width: none !important; }
 main .bb-faq .wrap-narrow > details { max-width: 896px; margin-left: auto; margin-right: auto; }
 main .bb-post-body:has(> [data-section="faq"]) { max-width: none !important; }
 main .bb-post-body:has(> [data-section="faq"]) > :not([data-section="faq"]) { max-width: 820px; }
-main .bb-post-body > [data-section="faq"] > :not(details) { max-width: 820px; }
+main .bb-post-body > [data-section="faq"] > :is(h2, h3) { max-width: none !important; text-align: center; }
 main .bb-post-body > [data-section="faq"] > details { max-width: 820px; margin-left: auto; margin-right: auto; }
 
 /* 2. cards */
