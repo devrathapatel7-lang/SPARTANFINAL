@@ -1,3 +1,9 @@
+/* Quote buttons on pages without the form (data-src-btn) go to /contact/#src=<this page>|<button>, which the contact
+   form writes into its source field. Set here so the button markup is the same on every page. */
+(function () {
+  var a = document.querySelectorAll('a[data-src-btn]');
+  for (var i = 0; i < a.length; i++) a[i].setAttribute('href', '/contact/#src=' + location.pathname + '|' + a[i].getAttribute('data-src-btn'));
+})();
 /* Copies every website lead into Spartan's CRM, the same as the old site did. Never blocks the form. */
 document.addEventListener('submit', function (e) {
   var f = e.target;
