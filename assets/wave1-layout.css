@@ -79,3 +79,5 @@ main p.table-src { font-size: max(12px, .8em); line-height: 1.5; color: var(--mu
 
 /* 7. breadcrumb strip gets the pale tint so it reads apart from the white band below (WC-878, WC-1061; 12-23) */
 main > div:has(> nav.crumbs) { background: var(--tint); border-bottom: 1px solid #e3e6ea; }
+/* 8. breadcrumb text darker on the tinted strip: #6b7280 on --tint was 4.29:1, under 4.5 (PageSpeed colour contrast; 12-23) */
+main > div:has(> nav.crumbs) .crumbs, main > div:has(> nav.crumbs) .crumbs span { color: #4b5563; }
