@@ -18,12 +18,12 @@ main .wrap > :is(h1, h2, h3, p, .kicker, .section-lead, .dir-intro),
 main .wrap > div:not([class]) > :is(h2, h3, p),
 main .wrap-narrow > :is(h2, h3, p, .kicker),
 main .wrap :is(.ba-feature, .xp-block, .wrap-narrow, .bb-post-body, .towns-head, .place-group, .ty-proof, .xp-compare) > :is(h2, h3, p, .kicker, .section-lead),
-main .bb-center-head :is(h2, h3, p, .kicker):not(.bb-card *):not(li *):not(blockquote *):not(details *) {
+main .bb-center-head :is(h2, h3, p, .kicker):not(:is(.bb-card, .svc-card, .place-card, .job-card, .work-item) *):not(li *):not(blockquote *):not(details *) {
   margin-left: 0 !important;
 }
 
 /* 1c. centred text spans the whole column so it stays centred */
-main :is(.bb-center-head, .wrap-narrow, .cta-band, .bb-hero-center, .towns-head, .ty-proof, .ba-feature, .xp-compare) :is(h1, h2, h3, p, .kicker, .section-lead):not(.bb-card *):not(li *):not(blockquote *):not(details *):not(.bb-post-body *):not(.xp-policy *),
+main :is(.bb-center-head, .wrap-narrow, .cta-band, .bb-hero-center, .towns-head, .ty-proof, .ba-feature, .xp-compare) :is(h1, h2, h3, p, .kicker, .section-lead):not(:is(.bb-card, .svc-card, .place-card, .job-card, .work-item) *):not(li *):not(blockquote *):not(details *):not(.bb-post-body *):not(.xp-policy *),
 main .section > .wrap > :is(.kicker, h2, .section-lead, p.sec-cta) {
   max-width: none !important;
   margin-right: 0 !important;
@@ -59,3 +59,20 @@ main p.post-sources, main p.p-long.post-sources {
 @media (max-width: 600px) {
   main figure > div[style*="grid-template-columns"] { grid-template-columns: 1fr !important; }
 }
+
+/* 5. photo captions (alt text shown) + one photo shape per block (Niño 12-22) */
+main figure.card-photo { margin: 0 0 var(--len-14px, 14px); }
+main figure.card-photo img { margin-bottom: 0 !important; }
+main figure.card-photo figcaption, main figure.ba figcaption { margin-top: 6px; font-size: 12.5px; line-height: 1.4; color: var(--muted, #5b6470); font-weight: 400; text-align: left; }
+main .place-card figure.card-photo { margin: 0; }
+main .place-card figure.card-photo figcaption { padding: 6px 16px 0; }
+main .job-card figure.card-photo { margin: 0 0 var(--space-3, 12px); }
+main .bb-media-stack { position: relative; }
+main .bb-media-stack > .media-cap { display: block; position: absolute; top: 14px; left: 14px; right: auto; max-width: calc(100% - 28px); margin: 0; padding: 5px 10px; border-radius: 6px; background: rgba(10,20,35,.72); color: #fff; font-size: 12.5px; line-height: 1.35; z-index: 2; }
+@media (min-width: 861px) { main .svc-card img { height: auto !important; aspect-ratio: 16 / 9; } }
+main .bb-masonry .work-item img { aspect-ratio: 16 / 10; }
+main :is(.svc-card, .place-card) figure.card-photo figcaption { color: rgba(255,255,255,.72); padding-left: var(--len-22px, 22px); padding-right: var(--len-22px, 22px); }
+main .place-card figure.card-photo figcaption { padding: 8px 16px 0; }
+
+/* 6. source notes under tables render as footnotes (12-23) */
+main p.table-src { font-size: max(12px, .8em); line-height: 1.5; color: var(--muted-2); text-align: left; border-top: 1px solid #e3e6ea; padding-top: 6px; margin-top: 8px; }
