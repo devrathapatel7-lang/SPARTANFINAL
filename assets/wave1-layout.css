@@ -76,3 +76,6 @@ main .place-card figure.card-photo figcaption { padding: 8px 16px 0; }
 
 /* 6. source notes under tables render as footnotes (12-23) */
 main p.table-src { font-size: max(12px, .8em); line-height: 1.5; color: var(--muted-2); text-align: left; border-top: 1px solid #e3e6ea; padding-top: 6px; margin-top: 8px; }
+
+/* 7. breadcrumb strip gets the pale tint so it reads apart from the white band below (WC-878, WC-1061; 12-23) */
+main > div:has(> nav.crumbs) { background: var(--tint); border-bottom: 1px solid #e3e6ea; }
