@@ -85,3 +85,5 @@ main > div:has(> nav.crumbs) .crumbs, main > div:has(> nav.crumbs) .crumbs span 
 /* 9. fact block marker (batch L) and area map figure (batch M) get their own rules: same values they render with now, so nothing moves (WC-1034; 12-24) */
 main .tx-tldr { margin: var(--len-14px) 0; }
 main figure.map-fig { margin: 0; flex: 0 0 auto; }
+/* 10. job-card photo captions darker: #6b7280 on the pale card was 4.29:1, under 4.5 (PageSpeed colour contrast; 12-24) */
+main .job-card figure.card-photo figcaption { color: #4b5563; }
