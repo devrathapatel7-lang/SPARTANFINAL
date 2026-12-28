@@ -92,4 +92,4 @@ main .job-card figure.card-photo figcaption { color: #4b5563; }
 @media (min-width: 1025px) { main .place-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } main .place-grid.cols-4 > .place-card:last-child:nth-child(3n+1) { grid-column: auto; } }
 
 /* 7. visible last-updated line above the closing call band (WC-1244) */
-main .page-updated, .page-updated { margin: 22px 0 0; font-size: .85rem; line-height: 1.4; color: var(--muted, #5b6470); text-align: center; }
+main .page-updated, .page-updated { margin: 22px auto; max-width: none; font-size: .85rem; line-height: 1.4; color: var(--muted, #5b6470); text-align: center; }
