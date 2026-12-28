@@ -87,3 +87,9 @@ main .tx-tldr { margin: var(--len-14px) 0; }
 main figure.map-fig { margin: 0; flex: 0 0 auto; }
 /* 10. job-card photo captions darker: #6b7280 on the pale card was 4.29:1, under 4.5 (PageSpeed colour contrast; 12-24) */
 main .job-card figure.card-photo figcaption { color: #4b5563; }
+
+/* 6. areas hub town grid in 4 columns on desktop (Jeff 12-28 card note, GG53) */
+@media (min-width: 1025px) { main .place-grid.cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); } main .place-grid.cols-4 > .place-card:last-child:nth-child(3n+1) { grid-column: auto; } }
+
+/* 7. visible last-updated line above the closing call band (WC-1244) */
+main .page-updated, .page-updated { margin: 22px 0 0; font-size: .85rem; line-height: 1.4; color: var(--muted, #5b6470); text-align: center; }
