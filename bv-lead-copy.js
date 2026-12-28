@@ -44,7 +44,20 @@
     if (navigator.sendBeacon) navigator.sendBeacon(url, fd);
   }
 
-  // Forms: copy the fields formsubmit gets. Never blocks or changes the real submit.
+  // Forms that post to Bloomview's own handler (since 2026-12-28): it logs the lead itself, so no copy is sent.
+  // Only add the page and where the visitor came from.
+  document.addEventListener("submit", function (e) {
+    var f = e.target;
+    if (!f || !/collect\/spartan-form\.php/.test(f.getAttribute("action") || "")) return;
+    var add = { page: location.pathname, bv_channel: ft.ch, bv_landing: ft.land, bv_evidence: ft.ev };
+    for (var k in add) {
+      var el = f.querySelector('input[name="' + k + '"]');
+      if (!el) { el = document.createElement("input"); el.type = "hidden"; el.name = k; f.appendChild(el); }
+      el.value = add[k];
+    }
+  }, true);
+
+  // Forms still on formsubmit: copy the fields it gets. Never blocks or changes the real submit.
   document.addEventListener("submit", function (e) {
     var f = e.target;
     if (!f || !/formsubmit\.co/.test(f.action || "")) return;
