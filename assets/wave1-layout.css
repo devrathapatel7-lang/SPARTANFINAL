@@ -93,3 +93,7 @@ main .job-card figure.card-photo figcaption { color: #4b5563; }
 
 /* 7. visible last-updated line above the closing call band (WC-1244) */
 main .page-updated, .page-updated { margin: 22px auto; max-width: none; font-size: .85rem; line-height: 1.4; color: var(--muted, #5b6470); text-align: center; }
+
+/* 11. before/after feature sits in the middle of the column: rule 1a pinned it to the left edge, so its centred
+   heading, photo and button sat off-centre in the centred home band (Niño QA 12-29). Home is the only page with it. */
+main .wrap .ba-feature { margin-left: auto !important; margin-right: auto !important; }
