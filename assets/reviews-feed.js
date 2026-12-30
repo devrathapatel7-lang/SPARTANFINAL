@@ -46,7 +46,6 @@
     list.forEach(function (x, i) {
       var fig = el('figure', 'review-card');
       fig.setAttribute('data-review-source', 'google-live');
-      fig.setAttribute('role', 'group');
       fig.setAttribute('aria-label', 'Newest Google review ' + (i + 1) + ' of ' + list.length);
       var st = el('span', 'stars');
       st.setAttribute('role', 'img');
