@@ -97,3 +97,7 @@ main .page-updated, .page-updated { margin: 22px auto; max-width: none; font-siz
 /* 11. before/after feature sits in the middle of the column: rule 1a pinned it to the left edge, so its centred
    heading, photo and button sat off-centre in the centred home band (Niño QA 12-29). Home is the only page with it. */
 main .wrap .ba-feature { margin-left: auto !important; margin-right: auto !important; }
+
+/* 12. blog post photos top out at 800px wide, left edge in line with the text of the 820px column, so the 1600px original is a true 2x
+   (All tasks "No gaps in image sizes", Niño 01-02). Photo pairs inside a figure are not touched. */
+main .bb-post-body figure > img { display: block; max-width: min(100%, 800px); margin-left: 0; margin-right: auto; }
