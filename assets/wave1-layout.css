@@ -101,3 +101,6 @@ main .wrap .ba-feature { margin-left: auto !important; margin-right: auto !impor
 /* 12. blog post photos top out at 800px wide, left edge in line with the text of the 820px column, so the 1600px original is a true 2x
    (All tasks "No gaps in image sizes", Niño 01-02). Photo pairs inside a figure are not touched. */
 main .bb-post-body figure > img { display: block; max-width: min(100%, 800px); margin-left: 0; margin-right: auto; }
+
+/* 13. full-width band around the Last updated line, so no top-level band in main is 1180px (All tasks layout row, Niño 01-02). */
+main > .page-updated-band { display: block; width: 100%; }
