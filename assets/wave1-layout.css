@@ -104,3 +104,6 @@ main .bb-post-body figure > img { display: block; max-width: min(100%, 800px); m
 
 /* 13. full-width band around the Last updated line, so no top-level band in main is 1180px (All tasks layout row, Niño 01-02). */
 main > .page-updated-band { display: block; width: 100%; }
+
+/* 14. blog photo captions: #6b7280 on the cream band (#f5f1ea) was 4.29:1, under 4.5. Same fix as fix5 on job-pair captions (All tasks accessibility, Niño 01-02). */
+main .bb-post-body figcaption { color: var(--c-4b5563, #4b5563); }
