@@ -107,3 +107,6 @@ main > .page-updated-band { display: block; width: 100%; }
 
 /* 14. blog photo captions: #6b7280 on the cream band (#f5f1ea) was 4.29:1, under 4.5. Same fix as fix5 on job-pair captions (All tasks accessibility, Niño 01-02). */
 main .bb-post-body figcaption { color: var(--c-4b5563, #4b5563); }
+
+/* 15. red accent inside a small heading on a light band: #e40101 on #f5f1ea was 4.33:1 (under 4.5 for 18px text); the site's darker red --orange-2 #c60000 is 5.48:1. Big headings keep #e40101 (All tasks accessibility, Niño 01-02). */
+main :is(.bb-pale, .bb-white) h3 .h2-accent { color: var(--orange-2, #c60000) !important; }
